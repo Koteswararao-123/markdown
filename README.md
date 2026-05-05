@@ -12,6 +12,6 @@
 
 ## Error Fix
 
-1. If it shows password is incorrect
+If it shows password is incorrect
 
-go with reset password
+1. go with reset password
