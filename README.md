@@ -1,9 +1,17 @@
-# markdown
+# Login Guide
 
-## Learning day 1
+## Steps
 
-- for Technical content writer
-- To get job and build career
+1. Open app
+2. Enter user name and password
+3. Click login
 
-  I am willingness to learn **new things**.
-  I am a *Quick Learner*.
+## Note
+
+- Make sure internet is connected
+
+## Error Fix
+
+1. If it shows password is incorrect
+
+go with reset password
